@@ -8,7 +8,7 @@
 	temp_wd <- tempdir() # update this address
 	temp_wd_zip <- paste0(temp_wd,"/003.mzML_UFAx_testfiles.zip")
 	spreadsheet <- readxl::read_xlsx(SSh1)
-	download.file("https://github.com/idslme/IDSL.UFAx/blob/main/UFAx_educational_files/003.mzML_UFAx_testfiles.zip?raw=true", destfile = temp_wd_zip)
+	download.file("https://github.com/idslme/IDSL.UFAx/blob/main/UFAx_educational_files/003.mzML_UFAx_testfiles.zip?raw=true", destfile = temp_wd_zip, mode = "wb")
 	unzip(temp_wd_zip, exdir = temp_wd)
 	spreadsheet[1, 4] <- temp_wd
 	spreadsheet[4, 4] <- temp_wd
